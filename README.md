@@ -16,7 +16,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - No es gratuito.
 - No permite colaboración simultánea en equipo.
 
-**Licencia:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
+**:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
 
 ---
 
