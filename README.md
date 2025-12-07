@@ -1,4 +1,4 @@
-# Repositorio Digital de Herramientas Didácticas para Gastronomía
+# Repositorio Digital De Herramientas Didácticas Para Gastronomía
 
 Este repositorio contiene una lista de herramientas útiles para la enseñanza y práctica en gastronomía, incluyendo gestores de recetas, software de diseño, control de costos, edición de videos y más. Cada herramienta incluye ventajas, desventajas, licencias y enlaces oficiales.
 
