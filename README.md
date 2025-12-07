@@ -147,4 +147,4 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 
 ---
 
-*Repositorio creado para fines educativos y de referencia.*
+*Este repositorio fue creado para fines educativos y de referencia.*
