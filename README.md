@@ -16,7 +16,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - No es gratuito.
 - No permite colaboración simultánea en equipo.
 
-**:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
+**** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
 
 ---
 
@@ -30,7 +30,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - Algunas funcionalidades avanzadas requieren pago.
 - Puede ser lento en computadoras de bajos recursos.
 
-**Licencia:** ![Freemium](https://img.shields.io/badge/Licencia-Freemium-blue)
+**** ![Freemium](https://img.shields.io/badge/Licencia-Freemium-blue)
 
 ---
 
@@ -44,7 +44,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - Requiere suscripción mensual.
 - Curva de aprendizaje inicial.
 
-**Licencia:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
+**** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
 
 ---
 
@@ -58,7 +58,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - No es una herramienta profesional de edición avanzada.
 - Tiene costo mensual.
 
-**Licencia:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
+**** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
 
 ---
 
@@ -71,7 +71,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 **Desventajas:**
 - La versión gratuita limita automatizaciones.
 
-**Licencia:** ![Freemium](https://img.shields.io/badge/Licencia-Freemium-blue)
+**** ![Freemium](https://img.shields.io/badge/Licencia-Freemium-blue)
 
 ---
 
@@ -83,7 +83,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 **Desventajas:**
 - Funcionalidades básicas únicamente.
 
-**Licencia:** ![Gratis](https://img.shields.io/badge/Licencia-Gratuita-brightgreen)
+**** ![Gratis](https://img.shields.io/badge/Licencia-Gratuita-brightgreen)
 
 ---
 
@@ -96,7 +96,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 **Desventajas:**
 - Requiere conexión a internet.
 
-**Licencia:** ![Freemium](https://img.shields.io/badge/Licencia-Freemium-blue)
+**** ![Freemium](https://img.shields.io/badge/Licencia-Freemium-blue)
 
 ---
 
@@ -109,7 +109,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - Pago mensual.
 - Requiere conocimientos básicos de gestión financiera culinaria.
 
-**Licencia:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
+**** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
 
 ---
 
@@ -122,7 +122,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - Suscripción mensual.
 - Curva de aprendizaje mayor que Canva.
 
-**Licencia:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
+**** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
 
 ---
 
@@ -135,7 +135,7 @@ Este repositorio contiene una lista de herramientas útiles para la enseñanza y
 - Pago anual.
 - Solo disponible en inglés.
 
-**Licencia:** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
+**** ![Commercial](https://img.shields.io/badge/Licencia-Comercial-red)
 
 ---
 
